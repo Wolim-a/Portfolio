@@ -8,7 +8,7 @@ export default function ProjectCase({ data, className = '' }) {
   return (
     <article className={`grid items-start gap-10 lg:grid-cols-2 ${className}`}>
       <div className={data.reverse ? 'lg:order-2' : ''}>
-        <p className="eyebrow">{data.eyebrow}</p>
+        <p className="flair">{data.eyebrow}</p>
         <h3 className="mt-1 text-2xl font-bold tracking-tight">{data.title}</h3>
         <p className="mt-3 text-mu">
           <b className="text-tx">Problema.</b> {data.problem}
