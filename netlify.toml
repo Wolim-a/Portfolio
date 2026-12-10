@@ -1,0 +1,5 @@
+[build]
+  # Run pnpm through npx so the build works even where pnpm isn't preinstalled,
+  # and install from the lockfile first (a fast no-op when dependencies are already installed).
+  command = "npx --yes pnpm@10.34.10 install --frozen-lockfile && npx --yes pnpm@10.34.10 run build"
+  publish = "dist"
